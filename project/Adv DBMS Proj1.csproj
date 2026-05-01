@@ -1,0 +1,301 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{B5E26E50-2546-4826-847E-ACE6BDD8010B}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>Adv_DBMS_Proj1</RootNamespace>
+    <AssemblyName>Adv DBMS Proj1</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AddOwner.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AddOwner.Designer.cs">
+      <DependentUpon>AddOwner.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AddTenant.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AddTenant.Designer.cs">
+      <DependentUpon>AddTenant.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AddProperty.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AddProperty.Designer.cs">
+      <DependentUpon>AddProperty.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DatabaseHelper.cs" />
+    <Compile Include="EditOwner.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="EditOwner.Designer.cs">
+      <DependentUpon>EditOwner.cs</DependentUpon>
+    </Compile>
+    <Compile Include="EditTenant.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="EditTenant.Designer.cs">
+      <DependentUpon>EditTenant.cs</DependentUpon>
+    </Compile>
+    <Compile Include="EditProperty.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="EditProperty.Designer.cs">
+      <DependentUpon>EditProperty.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DeleteProperty.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DeleteProperty.Designer.cs">
+      <DependentUpon>DeleteProperty.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DeleteOwner.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DeleteOwner.Designer.cs">
+      <DependentUpon>DeleteOwner.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DeleteTenant.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DeleteTenant.Designer.cs">
+      <DependentUpon>DeleteTenant.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DeleteAgreement.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DeleteAgreement.Designer.cs">
+      <DependentUpon>DeleteAgreement.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DeletePayment.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DeletePayment.Designer.cs">
+      <DependentUpon>DeletePayment.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SignUpPage.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SignUpPage.Designer.cs">
+      <DependentUpon>SignUpPage.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PaymentsDashboard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PaymentsDashboard.Designer.cs">
+      <DependentUpon>PaymentsDashboard.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ViewPayments.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ViewPayments.Designer.cs">
+      <DependentUpon>ViewPayments.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ViewOwners.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ViewOwners.Designer.cs">
+      <DependentUpon>ViewOwners.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ViewTenants.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ViewTenants.Designer.cs">
+      <DependentUpon>ViewTenants.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ViewProperties.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ViewProperties.Designer.cs">
+      <DependentUpon>ViewProperties.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ReportsDashboard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ReportsDashboard.Designer.cs">
+      <DependentUpon>ReportsDashboard.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ViewAgreements.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ViewAgreements.Designer.cs">
+      <DependentUpon>ViewAgreements.cs</DependentUpon>
+    </Compile>
+    <Compile Include="RentalAgreementDashboard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="RentalAgreementDashboard.Designer.cs">
+      <DependentUpon>RentalAgreementDashboard.cs</DependentUpon>
+    </Compile>
+    <Compile Include="LoginPage.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="LoginPage.Designer.cs">
+      <DependentUpon>LoginPage.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Dashboard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Dashboard.Designer.cs">
+      <DependentUpon>Dashboard.cs</DependentUpon>
+    </Compile>
+    <Compile Include="TenantDshboard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TenantDshboard.Designer.cs">
+      <DependentUpon>TenantDshboard.cs</DependentUpon>
+    </Compile>
+    <Compile Include="OwnerDashboard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="OwnerDashboard.Designer.cs">
+      <DependentUpon>OwnerDashboard.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PropertiesDashboard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PropertiesDashboard.Designer.cs">
+      <DependentUpon>PropertiesDashboard.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="AddOwner.resx">
+      <DependentUpon>AddOwner.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AddProperty.resx">
+      <DependentUpon>AddProperty.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AddTenant.resx">
+      <DependentUpon>AddTenant.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DeleteAgreement.resx">
+      <DependentUpon>DeleteAgreement.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DeleteOwner.resx">
+      <DependentUpon>DeleteOwner.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DeletePayment.resx">
+      <DependentUpon>DeletePayment.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DeleteTenant.resx">
+      <DependentUpon>DeleteTenant.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="EditOwner.resx">
+      <DependentUpon>EditOwner.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="EditProperty.resx">
+      <DependentUpon>EditProperty.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="EditTenant.resx">
+      <DependentUpon>EditTenant.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DeleteProperty.resx">
+      <DependentUpon>DeleteProperty.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="LoginPage.resx">
+      <DependentUpon>LoginPage.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dashboard.resx">
+      <DependentUpon>Dashboard.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="OwnerDashboard.resx">
+      <DependentUpon>OwnerDashboard.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PaymentsDashboard.resx">
+      <DependentUpon>PaymentsDashboard.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PropertiesDashboard.resx">
+      <DependentUpon>PropertiesDashboard.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="RentalAgreementDashboard.resx">
+      <DependentUpon>RentalAgreementDashboard.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportsDashboard.resx">
+      <DependentUpon>ReportsDashboard.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SignUpPage.resx">
+      <DependentUpon>SignUpPage.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TenantDshboard.resx">
+      <DependentUpon>TenantDshboard.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ViewAgreements.resx">
+      <DependentUpon>ViewAgreements.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ViewOwners.resx">
+      <DependentUpon>ViewOwners.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ViewPayments.resx">
+      <DependentUpon>ViewPayments.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ViewProperties.resx">
+      <DependentUpon>ViewProperties.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ViewTenants.resx">
+      <DependentUpon>ViewTenants.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
